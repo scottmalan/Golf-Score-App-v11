@@ -1,0 +1,762 @@
+{
+  "The Heather (The Highlands)": {
+    "holes": [
+      {
+        "Hole": 1,
+        "Par": 4
+      },
+      {
+        "Hole": 2,
+        "Par": 4
+      },
+      {
+        "Hole": 3,
+        "Par": 4
+      },
+      {
+        "Hole": 4,
+        "Par": 3
+      },
+      {
+        "Hole": 5,
+        "Par": 5
+      },
+      {
+        "Hole": 6,
+        "Par": 3
+      },
+      {
+        "Hole": 7,
+        "Par": 4
+      },
+      {
+        "Hole": 8,
+        "Par": 4
+      },
+      {
+        "Hole": 9,
+        "Par": 5
+      },
+      {
+        "Hole": 10,
+        "Par": 4
+      },
+      {
+        "Hole": 11,
+        "Par": 5
+      },
+      {
+        "Hole": 12,
+        "Par": 3
+      },
+      {
+        "Hole": 13,
+        "Par": 4
+      },
+      {
+        "Hole": 14,
+        "Par": 4
+      },
+      {
+        "Hole": 15,
+        "Par": 5
+      },
+      {
+        "Hole": 16,
+        "Par": 3
+      },
+      {
+        "Hole": 17,
+        "Par": 4
+      },
+      {
+        "Hole": 18,
+        "Par": 4
+      }
+    ]
+  },
+  "Arthur Hills (The Highlands)": {
+    "holes": [
+      {
+        "Hole": 1,
+        "Par": 4
+      },
+      {
+        "Hole": 2,
+        "Par": 4
+      },
+      {
+        "Hole": 3,
+        "Par": 5
+      },
+      {
+        "Hole": 4,
+        "Par": 4
+      },
+      {
+        "Hole": 5,
+        "Par": 4
+      },
+      {
+        "Hole": 6,
+        "Par": 5
+      },
+      {
+        "Hole": 7,
+        "Par": 3
+      },
+      {
+        "Hole": 8,
+        "Par": 4
+      },
+      {
+        "Hole": 9,
+        "Par": 3
+      },
+      {
+        "Hole": 10,
+        "Par": 4
+      },
+      {
+        "Hole": 11,
+        "Par": 5
+      },
+      {
+        "Hole": 12,
+        "Par": 4
+      },
+      {
+        "Hole": 13,
+        "Par": 5
+      },
+      {
+        "Hole": 14,
+        "Par": 3
+      },
+      {
+        "Hole": 15,
+        "Par": 4
+      },
+      {
+        "Hole": 16,
+        "Par": 3
+      },
+      {
+        "Hole": 17,
+        "Par": 4
+      },
+      {
+        "Hole": 18,
+        "Par": 5
+      }
+    ]
+  },
+  "The Moor (The Highlands)": {
+    "holes": [
+      {
+        "Hole": 1,
+        "Par": 4
+      },
+      {
+        "Hole": 2,
+        "Par": 4
+      },
+      {
+        "Hole": 3,
+        "Par": 5
+      },
+      {
+        "Hole": 4,
+        "Par": 3
+      },
+      {
+        "Hole": 5,
+        "Par": 4
+      },
+      {
+        "Hole": 6,
+        "Par": 3
+      },
+      {
+        "Hole": 7,
+        "Par": 4
+      },
+      {
+        "Hole": 8,
+        "Par": 5
+      },
+      {
+        "Hole": 9,
+        "Par": 4
+      },
+      {
+        "Hole": 10,
+        "Par": 4
+      },
+      {
+        "Hole": 11,
+        "Par": 3
+      },
+      {
+        "Hole": 12,
+        "Par": 4
+      },
+      {
+        "Hole": 13,
+        "Par": 4
+      },
+      {
+        "Hole": 14,
+        "Par": 5
+      },
+      {
+        "Hole": 15,
+        "Par": 4
+      },
+      {
+        "Hole": 16,
+        "Par": 4
+      },
+      {
+        "Hole": 17,
+        "Par": 3
+      },
+      {
+        "Hole": 18,
+        "Par": 5
+      }
+    ]
+  },
+  "Donald Ross Memorial (The Highlands)": {
+    "holes": [
+      {
+        "Hole": 1,
+        "Par": 4
+      },
+      {
+        "Hole": 2,
+        "Par": 4
+      },
+      {
+        "Hole": 3,
+        "Par": 3
+      },
+      {
+        "Hole": 4,
+        "Par": 4
+      },
+      {
+        "Hole": 5,
+        "Par": 5
+      },
+      {
+        "Hole": 6,
+        "Par": 4
+      },
+      {
+        "Hole": 7,
+        "Par": 4
+      },
+      {
+        "Hole": 8,
+        "Par": 3
+      },
+      {
+        "Hole": 9,
+        "Par": 5
+      },
+      {
+        "Hole": 10,
+        "Par": 4
+      },
+      {
+        "Hole": 11,
+        "Par": 4
+      },
+      {
+        "Hole": 12,
+        "Par": 3
+      },
+      {
+        "Hole": 13,
+        "Par": 5
+      },
+      {
+        "Hole": 14,
+        "Par": 4
+      },
+      {
+        "Hole": 15,
+        "Par": 4
+      },
+      {
+        "Hole": 16,
+        "Par": 5
+      },
+      {
+        "Hole": 17,
+        "Par": 3
+      },
+      {
+        "Hole": 18,
+        "Par": 4
+      }
+    ]
+  },
+  "The Alpine (Boyne Mountain)": {
+    "holes": [
+      {
+        "Hole": 1,
+        "Par": 4
+      },
+      {
+        "Hole": 2,
+        "Par": 4
+      },
+      {
+        "Hole": 3,
+        "Par": 3
+      },
+      {
+        "Hole": 4,
+        "Par": 4
+      },
+      {
+        "Hole": 5,
+        "Par": 5
+      },
+      {
+        "Hole": 6,
+        "Par": 4
+      },
+      {
+        "Hole": 7,
+        "Par": 3
+      },
+      {
+        "Hole": 8,
+        "Par": 5
+      },
+      {
+        "Hole": 9,
+        "Par": 4
+      },
+      {
+        "Hole": 10,
+        "Par": 4
+      },
+      {
+        "Hole": 11,
+        "Par": 3
+      },
+      {
+        "Hole": 12,
+        "Par": 5
+      },
+      {
+        "Hole": 13,
+        "Par": 4
+      },
+      {
+        "Hole": 14,
+        "Par": 4
+      },
+      {
+        "Hole": 15,
+        "Par": 4
+      },
+      {
+        "Hole": 16,
+        "Par": 4
+      },
+      {
+        "Hole": 17,
+        "Par": 3
+      },
+      {
+        "Hole": 18,
+        "Par": 5
+      }
+    ]
+  },
+  "The Monument (Boyne Mountain)": {
+    "holes": [
+      {
+        "Hole": 1,
+        "Par": 5
+      },
+      {
+        "Hole": 2,
+        "Par": 4
+      },
+      {
+        "Hole": 3,
+        "Par": 3
+      },
+      {
+        "Hole": 4,
+        "Par": 4
+      },
+      {
+        "Hole": 5,
+        "Par": 5
+      },
+      {
+        "Hole": 6,
+        "Par": 4
+      },
+      {
+        "Hole": 7,
+        "Par": 4
+      },
+      {
+        "Hole": 8,
+        "Par": 4
+      },
+      {
+        "Hole": 9,
+        "Par": 3
+      },
+      {
+        "Hole": 10,
+        "Par": 5
+      },
+      {
+        "Hole": 11,
+        "Par": 4
+      },
+      {
+        "Hole": 12,
+        "Par": 4
+      },
+      {
+        "Hole": 13,
+        "Par": 3
+      },
+      {
+        "Hole": 14,
+        "Par": 5
+      },
+      {
+        "Hole": 15,
+        "Par": 4
+      },
+      {
+        "Hole": 16,
+        "Par": 4
+      },
+      {
+        "Hole": 17,
+        "Par": 3
+      },
+      {
+        "Hole": 18,
+        "Par": 4
+      }
+    ]
+  },
+  "Bay Harbor: Links / Quarry": {
+    "holes": [
+      {
+        "Hole": 1,
+        "Par": 4
+      },
+      {
+        "Hole": 2,
+        "Par": 4
+      },
+      {
+        "Hole": 3,
+        "Par": 4
+      },
+      {
+        "Hole": 4,
+        "Par": 3
+      },
+      {
+        "Hole": 5,
+        "Par": 4
+      },
+      {
+        "Hole": 6,
+        "Par": 4
+      },
+      {
+        "Hole": 7,
+        "Par": 5
+      },
+      {
+        "Hole": 8,
+        "Par": 3
+      },
+      {
+        "Hole": 9,
+        "Par": 5
+      },
+      {
+        "Hole": 10,
+        "Par": 4
+      },
+      {
+        "Hole": 11,
+        "Par": 3
+      },
+      {
+        "Hole": 12,
+        "Par": 5
+      },
+      {
+        "Hole": 13,
+        "Par": 4
+      },
+      {
+        "Hole": 14,
+        "Par": 5
+      },
+      {
+        "Hole": 15,
+        "Par": 4
+      },
+      {
+        "Hole": 16,
+        "Par": 4
+      },
+      {
+        "Hole": 17,
+        "Par": 3
+      },
+      {
+        "Hole": 18,
+        "Par": 4
+      }
+    ]
+  },
+  "Bay Harbor: Quarry / Preserve": {
+    "holes": [
+      {
+        "Hole": 1,
+        "Par": 4
+      },
+      {
+        "Hole": 2,
+        "Par": 3
+      },
+      {
+        "Hole": 3,
+        "Par": 5
+      },
+      {
+        "Hole": 4,
+        "Par": 4
+      },
+      {
+        "Hole": 5,
+        "Par": 5
+      },
+      {
+        "Hole": 6,
+        "Par": 4
+      },
+      {
+        "Hole": 7,
+        "Par": 4
+      },
+      {
+        "Hole": 8,
+        "Par": 3
+      },
+      {
+        "Hole": 9,
+        "Par": 4
+      },
+      {
+        "Hole": 10,
+        "Par": 4
+      },
+      {
+        "Hole": 11,
+        "Par": 4
+      },
+      {
+        "Hole": 12,
+        "Par": 4
+      },
+      {
+        "Hole": 13,
+        "Par": 5
+      },
+      {
+        "Hole": 14,
+        "Par": 3
+      },
+      {
+        "Hole": 15,
+        "Par": 5
+      },
+      {
+        "Hole": 16,
+        "Par": 4
+      },
+      {
+        "Hole": 17,
+        "Par": 4
+      },
+      {
+        "Hole": 18,
+        "Par": 3
+      }
+    ]
+  },
+  "Bay Harbor: Preserve / Links": {
+    "holes": [
+      {
+        "Hole": 1,
+        "Par": 4
+      },
+      {
+        "Hole": 2,
+        "Par": 4
+      },
+      {
+        "Hole": 3,
+        "Par": 4
+      },
+      {
+        "Hole": 4,
+        "Par": 5
+      },
+      {
+        "Hole": 5,
+        "Par": 3
+      },
+      {
+        "Hole": 6,
+        "Par": 5
+      },
+      {
+        "Hole": 7,
+        "Par": 4
+      },
+      {
+        "Hole": 8,
+        "Par": 4
+      },
+      {
+        "Hole": 9,
+        "Par": 3
+      },
+      {
+        "Hole": 10,
+        "Par": 4
+      },
+      {
+        "Hole": 11,
+        "Par": 4
+      },
+      {
+        "Hole": 12,
+        "Par": 4
+      },
+      {
+        "Hole": 13,
+        "Par": 3
+      },
+      {
+        "Hole": 14,
+        "Par": 4
+      },
+      {
+        "Hole": 15,
+        "Par": 4
+      },
+      {
+        "Hole": 16,
+        "Par": 5
+      },
+      {
+        "Hole": 17,
+        "Par": 3
+      },
+      {
+        "Hole": 18,
+        "Par": 5
+      }
+    ]
+  },
+  "Crooked Tree Golf Club": {
+    "holes": [
+      {
+        "Hole": 1,
+        "Par": 4
+      },
+      {
+        "Hole": 2,
+        "Par": 3
+      },
+      {
+        "Hole": 3,
+        "Par": 4
+      },
+      {
+        "Hole": 4,
+        "Par": 4
+      },
+      {
+        "Hole": 5,
+        "Par": 3
+      },
+      {
+        "Hole": 6,
+        "Par": 5
+      },
+      {
+        "Hole": 7,
+        "Par": 4
+      },
+      {
+        "Hole": 8,
+        "Par": 3
+      },
+      {
+        "Hole": 9,
+        "Par": 5
+      },
+      {
+        "Hole": 10,
+        "Par": 4
+      },
+      {
+        "Hole": 11,
+        "Par": 3
+      },
+      {
+        "Hole": 12,
+        "Par": 4
+      },
+      {
+        "Hole": 13,
+        "Par": 5
+      },
+      {
+        "Hole": 14,
+        "Par": 4
+      },
+      {
+        "Hole": 15,
+        "Par": 3
+      },
+      {
+        "Hole": 16,
+        "Par": 4
+      },
+      {
+        "Hole": 17,
+        "Par": 5
+      },
+      {
+        "Hole": 18,
+        "Par": 4
+      }
+    ]
+  }
+}

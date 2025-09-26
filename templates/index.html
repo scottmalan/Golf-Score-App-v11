@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Golf Score Entry</title>
+  <style>
+    body { font-family: sans-serif; margin: 20px; }
+    label { font-weight: bold; }
+    select, input[type="number"] { width: 100px; }
+    table { border-collapse: collapse; margin-top: 20px; }
+    th, td { border: 1px solid #ccc; padding: 4px 8px; text-align: center; }
+    th.sticky, td.sticky { position: sticky; left: 0; background: #f9f9f9; }
+    th { position: sticky; top: 0; background: #eee; z-index: 2; }
+  </style>
+  <script>
+    async function loadCourse() {
+      const course = document.getElementById("course").value;
+      const res = await fetch("/get_course/" + course);
+      const data = await res.json();
+      const holes = data.holes;
+      const tbody = document.getElementById("score-input");
+      tbody.innerHTML = "";
+
+      const parRow = document.createElement("tr");
+      const parLabel = document.createElement("td");
+      parLabel.innerText = "Par";
+      parLabel.className = "sticky";
+      parRow.appendChild(parLabel);
+      for (let i = 0; i < holes.length; i++) {
+        const td = document.createElement("td");
+        td.innerText = holes[i].par;
+        parRow.appendChild(td);
+      }
+      tbody.appendChild(parRow);
+
+      for (let p = 1; p <= 4; p++) {
+        const tr = document.createElement("tr");
+        const name = document.createElement("td");
+        name.innerText = "Player " + p;
+        name.className = "sticky";
+        tr.appendChild(name);
+        for (let i = 1; i <= 18; i++) {
+          const td = document.createElement("td");
+          const input = document.createElement("input");
+          input.type = "number";
+          input.name = "p" + p + "_hole_" + i;
+          input.min = 1;
+          input.max = 15;
+          input.required = true;
+          td.appendChild(input);
+          tr.appendChild(td);
+        }
+        tbody.appendChild(tr);
+      }
+    }
+  </script>
+</head>
+<body onload="loadCourse()">
+  <h2>Enter Golf Scores</h2>
+  <form method="post" action="/submit">
+    <label>Day:</label>
+    <select name="day" required>
+      <option>Day 1</option>
+      <option>Day 2</option>
+    </select>
+    <label>Session:</label>
+    <select name="session" required>
+      <option>Morning</option>
+      <option>Afternoon</option>
+    </select>
+    <label>Game Type:</label>
+    <select name="game_type" required>
+      <option>Stroke Play</option>
+      <option>Best Ball</option>
+      <option>Match Play</option>
+    </select>
+    <label>Course:</label>
+    <select name="course" id="course" onchange="loadCourse()" required>
+      {% for c in course_names %}
+        <option value="{{ c }}">{{ c }}</option>
+      {% endfor %}
+    </select><br><br>
+    <label>Player 1:</label>
+    <select name="player1" required>{% for p in players %}<option value="{{ p['Player'] }}">{{ p["Player"] }}</option>{% endfor %}</select>
+    <label>Player 2:</label>
+    <select name="player2" required>{% for p in players %}<option value="{{ p['Player'] }}">{{ p["Player"] }}</option>{% endfor %}</select>
+    <label>Player 3:</label>
+    <select name="player3" required>{% for p in players %}<option value="{{ p['Player'] }}">{{ p["Player"] }}</option>{% endfor %}</select>
+    <label>Player 4:</label>
+    <select name="player4" required>{% for p in players %}<option value="{{ p['Player'] }}">{{ p["Player"] }}</option>{% endfor %}</select><br><br>
+    <table>
+      <thead>
+        <tr><th class="sticky">Player</th>{% for i in range(1, 19) %}<th>{{ i }}</th>{% endfor %}</tr>
+      </thead>
+      <tbody id="score-input"></tbody>
+    </table><br>
+    <button type="submit">Submit Scores</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Leaderboard</title>
+  <style>
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { padding: 8px; border: 1px solid #ccc; text-align: center; }
+  </style>
+</head>
+<body>
+  <h2>Live Leaderboard</h2>
+  <table>
+    <tr>
+      <th>Day</th>
+      <th>Session</th>
+      <th>Course</th>
+      <th>Game Type</th>
+      <th>Players</th>
+      <th>Gross Total</th>
+      <th>Net Total</th>
+      <th>Result</th>
+    </tr>
+    {% for row in data %}
+    <tr>
+      <td>{{ row["Day"] }}</td>
+      <td>{{ row["Session"] }}</td>
+      <td>{{ row["Course"] }}</td>
+      <td>{{ row["GameType"] }}</td>
+      <td>{{ row["Players"] }}</td>
+      <td>{{ row["Gross"] }}</td>
+      <td>{{ row["Net"] }}</td>
+      <td>{{ row["Result"] }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+</body>
+</html>
